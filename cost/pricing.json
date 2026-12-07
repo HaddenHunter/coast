@@ -1,6 +1,6 @@
 {
   "_note": "本文件由 GitHub Actions 自动更新。页面只读取本地 pricing.json，不在用户访问时请求远端价格接口。数据源为 OpenRouter 公共 Models API，使用前仍建议核对官网。",
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "source": "OpenRouter Public Models API",
   "sourceUrl": "https://openrouter.ai/api/v1/models?sort=pricing-low-to-high",
   "count": 464,
@@ -12,16 +12,6 @@
       "output": 0,
       "cached": 0,
       "ctx": "262K",
-      "free": true,
-      "limit": null
-    },
-    {
-      "id": "baidu/ernie-5.5-flash-preview:free",
-      "provider": "Baidu",
-      "input": 0,
-      "output": 0,
-      "cached": 0,
-      "ctx": "1.0M",
       "free": true,
       "limit": null
     },
@@ -278,6 +268,16 @@
     {
       "id": "~z-ai/glm-flash-latest",
       "provider": "~Z Ai",
+      "input": 0.0356,
+      "output": 0.08149999999999999,
+      "cached": 0.03,
+      "ctx": "1.0M",
+      "free": false,
+      "limit": null
+    },
+    {
+      "id": "z-ai/glm-5.3-flash",
+      "provider": "Z Ai",
       "input": 0.0356,
       "output": 0.08149999999999999,
       "cached": 0.03,
@@ -576,16 +576,6 @@
       "limit": null
     },
     {
-      "id": "google/gemma-4-26b-a4b-it",
-      "provider": "Google",
-      "input": 0.0675,
-      "output": 0.22499999999999998,
-      "cached": 0.0375,
-      "ctx": "262K",
-      "free": false,
-      "limit": null
-    },
-    {
       "id": "openai/gpt-5-nano",
       "provider": "OpenAI",
       "input": 0.049999999999999996,
@@ -632,6 +622,16 @@
       "output": 0.19999999999999998,
       "cached": 0.075,
       "ctx": "256K",
+      "free": false,
+      "limit": null
+    },
+    {
+      "id": "google/gemma-3-27b-it",
+      "provider": "Google",
+      "input": 0.08,
+      "output": 0.16,
+      "cached": 0.08,
+      "ctx": "131K",
       "free": false,
       "limit": null
     },
@@ -806,6 +806,16 @@
       "limit": null
     },
     {
+      "id": "google/gemma-4-26b-a4b-it",
+      "provider": "Google",
+      "input": 0.09,
+      "output": 0.3,
+      "cached": 0.049999999999999996,
+      "ctx": "262K",
+      "free": false,
+      "limit": null
+    },
+    {
       "id": "liquid/lfm-2.5-24b-a2b",
       "provider": "Liquid",
       "input": 0.049999999999999996,
@@ -852,16 +862,6 @@
       "output": 0.19999999999999998,
       "cached": 0.09999999999999999,
       "ctx": "66K",
-      "free": false,
-      "limit": null
-    },
-    {
-      "id": "google/gemma-3-27b-it",
-      "provider": "Google",
-      "input": 0.08,
-      "output": 0.44999999999999996,
-      "cached": 0.04,
-      "ctx": "131K",
       "free": false,
       "limit": null
     },
@@ -1466,26 +1466,6 @@
       "limit": null
     },
     {
-      "id": "xiaomi/mimo-v2.6-flash-mopd",
-      "provider": "Xiaomi",
-      "input": 0.25,
-      "output": 0.5,
-      "cached": 0.024999999999999998,
-      "ctx": "1.0M",
-      "free": false,
-      "limit": null
-    },
-    {
-      "id": "z-ai/glm-5.3-flash",
-      "provider": "Z Ai",
-      "input": 0.22499999999999998,
-      "output": 0.75,
-      "cached": 0.045,
-      "ctx": "1.0M",
-      "free": false,
-      "limit": null
-    },
-    {
       "id": "z-ai/glm-4.5-air",
       "provider": "Z Ai",
       "input": 0.19999999999999998,
@@ -1702,6 +1682,16 @@
       "output": 0.8999999999999999,
       "cached": 0.049999999999999996,
       "ctx": "131K",
+      "free": false,
+      "limit": null
+    },
+    {
+      "id": "baidu/ernie-5.5-flash-preview",
+      "provider": "Baidu",
+      "input": 0.28,
+      "output": 1.13,
+      "cached": 0.028,
+      "ctx": "1.0M",
       "free": false,
       "limit": null
     },
@@ -2136,26 +2126,6 @@
       "limit": null
     },
     {
-      "id": "~deepseek/deepseek-pro-latest",
-      "provider": "~Deepseek",
-      "input": 0.1307,
-      "output": 4.4,
-      "cached": 0.13,
-      "ctx": "1.0M",
-      "free": false,
-      "limit": null
-    },
-    {
-      "id": "deepseek/deepseek-v4-pro-0813",
-      "provider": "DeepSeek",
-      "input": 0.1307,
-      "output": 4.4,
-      "cached": 0.13,
-      "ctx": "1.0M",
-      "free": false,
-      "limit": null
-    },
-    {
       "id": "z-ai/glm-4.7",
       "provider": "Z Ai",
       "input": 0.39999999999999997,
@@ -2192,6 +2162,16 @@
       "output": 2.25,
       "cached": 0.0375,
       "ctx": "400K",
+      "free": false,
+      "limit": null
+    },
+    {
+      "id": "xiaomi/mimo-v2.6-flash-mopd",
+      "provider": "Xiaomi",
+      "input": 0.5,
+      "output": 1,
+      "cached": 0.049999999999999996,
+      "ctx": "1.0M",
       "free": false,
       "limit": null
     },
@@ -2272,6 +2252,26 @@
       "output": 2.1500000000000004,
       "cached": 0.09999999999999999,
       "ctx": "262K",
+      "free": false,
+      "limit": null
+    },
+    {
+      "id": "~deepseek/deepseek-pro-latest",
+      "provider": "~Deepseek",
+      "input": 0.3,
+      "output": 4.4,
+      "cached": 0.3,
+      "ctx": "1.0M",
+      "free": false,
+      "limit": null
+    },
+    {
+      "id": "deepseek/deepseek-v4-pro-0813",
+      "provider": "DeepSeek",
+      "input": 0.3,
+      "output": 4.4,
+      "cached": 0.3,
+      "ctx": "1.0M",
       "free": false,
       "limit": null
     },
