@@ -1,9 +1,9 @@
 {
   "_note": "本文件由 GitHub Actions 自动更新。页面只读取本地 pricing.json，不在用户访问时请求远端价格接口。数据源为 OpenRouter 公共 Models API，使用前仍建议核对官网。",
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "source": "OpenRouter Public Models API",
   "sourceUrl": "https://openrouter.ai/api/v1/models?sort=pricing-low-to-high",
-  "count": 475,
+  "count": 474,
   "models": [
     {
       "id": "~recursive/flint-latest:free",
@@ -116,16 +116,6 @@
       "limit": null
     },
     {
-      "id": "particle-ai/particle-1:free",
-      "provider": "Particle Ai",
-      "input": 0,
-      "output": 0,
-      "cached": 0,
-      "ctx": "1.0M",
-      "free": true,
-      "limit": null
-    },
-    {
       "id": "recursive/flint-v1.1:free",
       "provider": "Recursive",
       "input": 0,
@@ -196,6 +186,16 @@
       "limit": null
     },
     {
+      "id": "nvidia/nemotron-3.5-lightning",
+      "provider": "Nvidia",
+      "input": 0.024999999999999998,
+      "output": 0.09999999999999999,
+      "cached": 0.005,
+      "ctx": "1.0M",
+      "free": false,
+      "limit": null
+    },
+    {
       "id": "openai/gpt-oss-20b:batch",
       "provider": "OpenAI",
       "input": 0.024,
@@ -218,16 +218,6 @@
     {
       "id": "~deepseek/deepseek-flash-latest",
       "provider": "~Deepseek",
-      "input": 0.02,
-      "output": 0.19999999999999998,
-      "cached": 0.001,
-      "ctx": "1.0M",
-      "free": false,
-      "limit": null
-    },
-    {
-      "id": "deepseek/deepseek-v4.1-flash-1017",
-      "provider": "DeepSeek",
       "input": 0.02,
       "output": 0.19999999999999998,
       "cached": 0.001,
@@ -286,6 +276,16 @@
       "limit": null
     },
     {
+      "id": "~z-ai/glm-flash-latest",
+      "provider": "~Z Ai",
+      "input": 0.0356,
+      "output": 0.0784,
+      "cached": 0.03,
+      "ctx": "1.0M",
+      "free": false,
+      "limit": null
+    },
+    {
       "id": "inference-net/schematron-v2-turbo",
       "provider": "Inference Net",
       "input": 0.03,
@@ -312,16 +312,6 @@
       "output": 0.049999999999999996,
       "cached": 0.04,
       "ctx": "8K",
-      "free": false,
-      "limit": null
-    },
-    {
-      "id": "~z-ai/glm-flash-latest",
-      "provider": "~Z Ai",
-      "input": 0.0399,
-      "output": 0.0784,
-      "cached": 0.03,
-      "ctx": "1.0M",
       "free": false,
       "limit": null
     },
@@ -396,16 +386,6 @@
       "limit": null
     },
     {
-      "id": "z-ai/glm-5.3-flash",
-      "provider": "Z Ai",
-      "input": 0.041999999999999996,
-      "output": 0.184,
-      "cached": 0.041,
-      "ctx": "1.0M",
-      "free": false,
-      "limit": null
-    },
-    {
       "id": "tencent/hy-mt2-1.8b",
       "provider": "Tencent",
       "input": 0.044,
@@ -456,18 +436,18 @@
       "limit": null
     },
     {
-      "id": "~deepseek/deepseek-v4-flash-latest",
-      "provider": "~Deepseek",
-      "input": 0.0458,
-      "output": 0.27,
-      "cached": 0.035,
+      "id": "deepseek/deepseek-v4.1-flash-1017",
+      "provider": "DeepSeek",
+      "input": 0.045,
+      "output": 0.25,
+      "cached": 0.0025,
       "ctx": "1.0M",
       "free": false,
       "limit": null
     },
     {
-      "id": "deepseek/deepseek-v4-flash-0731",
-      "provider": "DeepSeek",
+      "id": "~deepseek/deepseek-v4-flash-latest",
+      "provider": "~Deepseek",
       "input": 0.0458,
       "output": 0.27,
       "cached": 0.035,
@@ -526,11 +506,11 @@
       "limit": null
     },
     {
-      "id": "nvidia/nemotron-3.5-lightning",
-      "provider": "Nvidia",
+      "id": "deepseek/deepseek-v4-flash-0731",
+      "provider": "DeepSeek",
       "input": 0.06,
-      "output": 0.16,
-      "cached": 0.03,
+      "output": 0.18,
+      "cached": 0.015,
       "ctx": "1.0M",
       "free": false,
       "limit": null
@@ -726,6 +706,16 @@
       "limit": null
     },
     {
+      "id": "minimax/minimax-m3.1-flash",
+      "provider": "Minimax",
+      "input": 0.075,
+      "output": 0.3,
+      "cached": 0.0075,
+      "ctx": "1.0M",
+      "free": false,
+      "limit": null
+    },
+    {
       "id": "mistralai/mistral-small-2603:batch",
       "provider": "Mistral",
       "input": 0.075,
@@ -791,6 +781,16 @@
       "input": 0.075,
       "output": 0.39999999999999997,
       "cached": 0.075,
+      "ctx": "262K",
+      "free": false,
+      "limit": null
+    },
+    {
+      "id": "tencent/hy3",
+      "provider": "Tencent",
+      "input": 0.0825,
+      "output": 0.33,
+      "cached": 0.020625,
       "ctx": "262K",
       "free": false,
       "limit": null
@@ -951,6 +951,16 @@
       "input": 0.08,
       "output": 0.5,
       "cached": 0.012,
+      "ctx": "1.0M",
+      "free": false,
+      "limit": null
+    },
+    {
+      "id": "z-ai/glm-5.3-flash",
+      "provider": "Z Ai",
+      "input": 0.105,
+      "output": 0.33999999999999997,
+      "cached": 0.02,
       "ctx": "1.0M",
       "free": false,
       "limit": null
@@ -1166,12 +1176,12 @@
       "limit": null
     },
     {
-      "id": "tencent/hy3",
-      "provider": "Tencent",
-      "input": 0.13199999999999998,
-      "output": 0.5279999999999999,
-      "cached": 0.032999999999999995,
-      "ctx": "262K",
+      "id": "~deepseek/deepseek-pro-latest",
+      "provider": "~Deepseek",
+      "input": 0.1386,
+      "output": 0.4158,
+      "cached": 0.00441,
+      "ctx": "1.0M",
       "free": false,
       "limit": null
     },
@@ -1256,6 +1266,16 @@
       "limit": null
     },
     {
+      "id": "qwen/qwen3.6-35b-a3b",
+      "provider": "Qwen",
+      "input": 0.116,
+      "output": 0.869,
+      "cached": 0.10400000000000001,
+      "ctx": "262K",
+      "free": false,
+      "limit": null
+    },
+    {
       "id": "openai/gpt-oss-safeguard-20b",
       "provider": "OpenAI",
       "input": 0.16999999999999998,
@@ -1282,16 +1302,6 @@
       "output": 0.6,
       "cached": 0.15,
       "ctx": "128K",
-      "free": false,
-      "limit": null
-    },
-    {
-      "id": "minimax/minimax-m3.1-flash",
-      "provider": "Minimax",
-      "input": 0.15,
-      "output": 0.6,
-      "cached": 0.015,
-      "ctx": "1.0M",
       "free": false,
       "limit": null
     },
@@ -1351,16 +1361,6 @@
       "input": 0.15,
       "output": 0.6,
       "cached": 0.15,
-      "ctx": "262K",
-      "free": false,
-      "limit": null
-    },
-    {
-      "id": "qwen/qwen3.6-35b-a3b",
-      "provider": "Qwen",
-      "input": 0.12,
-      "output": 0.8999999999999999,
-      "cached": 0.108,
       "ctx": "262K",
       "free": false,
       "limit": null
@@ -1751,7 +1751,7 @@
       "input": 0.3,
       "output": 0.8999999999999999,
       "cached": 0.06,
-      "ctx": "262K",
+      "ctx": "1.0M",
       "free": false,
       "limit": null
     },
@@ -1958,6 +1958,16 @@
     {
       "id": "motif-technologies/motif-3",
       "provider": "Motif Technologies",
+      "input": 0.3,
+      "output": 1.2,
+      "cached": 0.06,
+      "ctx": "262K",
+      "free": false,
+      "limit": null
+    },
+    {
+      "id": "nvidia/nemotron-3-ultra-550b-a55b",
+      "provider": "Nvidia",
       "input": 0.3,
       "output": 1.2,
       "cached": 0.06,
@@ -2206,26 +2216,6 @@
       "limit": null
     },
     {
-      "id": "~deepseek/deepseek-pro-latest",
-      "provider": "~Deepseek",
-      "input": 0.12940000000000002,
-      "output": 4.4,
-      "cached": 0.13,
-      "ctx": "1.0M",
-      "free": false,
-      "limit": null
-    },
-    {
-      "id": "deepseek/deepseek-v4-pro-0813",
-      "provider": "DeepSeek",
-      "input": 0.12940000000000002,
-      "output": 4.4,
-      "cached": 0.13,
-      "ctx": "1.0M",
-      "free": false,
-      "limit": null
-    },
-    {
       "id": "thinkingmachines/inkling-small",
       "provider": "Thinkingmachines",
       "input": 0.44999999999999996,
@@ -2376,6 +2366,16 @@
       "limit": null
     },
     {
+      "id": "deepseek/deepseek-v4-pro-0813",
+      "provider": "DeepSeek",
+      "input": 0.55,
+      "output": 2,
+      "cached": 0.3,
+      "ctx": "1.0M",
+      "free": false,
+      "limit": null
+    },
+    {
       "id": "moonshotai/kimi-k2.5",
       "provider": "Moonshotai",
       "input": 0.5,
@@ -2506,16 +2506,6 @@
       "limit": null
     },
     {
-      "id": "nvidia/nemotron-3-ultra-550b-a55b",
-      "provider": "Nvidia",
-      "input": 0.6,
-      "output": 2.4,
-      "cached": 0.12,
-      "ctx": "262K",
-      "free": false,
-      "limit": null
-    },
-    {
       "id": "openai/gpt-audio-mini",
       "provider": "OpenAI",
       "input": 0.6,
@@ -2532,6 +2522,16 @@
       "output": 3.5999999999999996,
       "cached": 0.3,
       "ctx": "262K",
+      "free": false,
+      "limit": null
+    },
+    {
+      "id": "deepseek/deepseek-v4-pro",
+      "provider": "DeepSeek",
+      "input": 0.7453339999999999,
+      "output": 1.5075,
+      "cached": 0.21,
+      "ctx": "1.0M",
       "free": false,
       "limit": null
     },
@@ -2622,16 +2622,6 @@
       "output": 3.5,
       "cached": 0.15,
       "ctx": "262K",
-      "free": false,
-      "limit": null
-    },
-    {
-      "id": "deepseek/deepseek-v4-pro",
-      "provider": "DeepSeek",
-      "input": 0.83838,
-      "output": 1.5358,
-      "cached": 0.19999999999999998,
-      "ctx": "1.0M",
       "free": false,
       "limit": null
     },
@@ -2936,16 +2926,6 @@
       "limit": null
     },
     {
-      "id": "~moonshotai/kimi-latest",
-      "provider": "~Moonshotai",
-      "input": 0.1453,
-      "output": 12.289399999999999,
-      "cached": 0.14,
-      "ctx": "1.0M",
-      "free": false,
-      "limit": null
-    },
-    {
       "id": "openai/gpt-4.1:batch",
       "provider": "OpenAI",
       "input": 1,
@@ -2962,16 +2942,6 @@
       "output": 4,
       "cached": 0.25,
       "ctx": "200K",
-      "free": false,
-      "limit": null
-    },
-    {
-      "id": "thinkingmachines/inkling",
-      "provider": "Thinkingmachines",
-      "input": 1,
-      "output": 4.05,
-      "cached": 0.16999999999999998,
-      "ctx": "1.0M",
       "free": false,
       "limit": null
     },
@@ -3262,6 +3232,26 @@
       "output": 5,
       "cached": 0.625,
       "ctx": "128K",
+      "free": false,
+      "limit": null
+    },
+    {
+      "id": "thinkingmachines/inkling",
+      "provider": "Thinkingmachines",
+      "input": 1.25,
+      "output": 5.0625,
+      "cached": 0.2125,
+      "ctx": "1.0M",
+      "free": false,
+      "limit": null
+    },
+    {
+      "id": "~moonshotai/kimi-latest",
+      "provider": "~Moonshotai",
+      "input": 0.192,
+      "output": 15.9,
+      "cached": 0.182,
+      "ctx": "1.0M",
       "free": false,
       "limit": null
     },
