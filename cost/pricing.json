@@ -1,6 +1,6 @@
 {
   "_note": "本文件由 GitHub Actions 自动更新。页面只读取本地 pricing.json，不在用户访问时请求远端价格接口。数据源为 OpenRouter 公共 Models API，使用前仍建议核对官网。",
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "source": "OpenRouter Public Models API",
   "sourceUrl": "https://openrouter.ai/api/v1/models?sort=pricing-low-to-high",
   "count": 466,
@@ -256,22 +256,22 @@
       "limit": null
     },
     {
-      "id": "~z-ai/glm-flash-latest",
-      "provider": "~Z Ai",
-      "input": 0.0356,
-      "output": 0.0784,
-      "cached": 0.03,
-      "ctx": "1.0M",
-      "free": false,
-      "limit": null
-    },
-    {
       "id": "google/gemma-4-26b-a4b-it:tee",
       "provider": "Google",
       "input": 0.032,
       "output": 0.117,
       "cached": 0.00864,
       "ctx": "262K",
+      "free": false,
+      "limit": null
+    },
+    {
+      "id": "~z-ai/glm-flash-latest",
+      "provider": "~Z Ai",
+      "input": 0.0356,
+      "output": 0.08149999999999999,
+      "cached": 0.03,
+      "ctx": "1.0M",
       "free": false,
       "limit": null
     },
@@ -292,6 +292,16 @@
       "output": 0.049999999999999996,
       "cached": 0.04,
       "ctx": "8K",
+      "free": false,
+      "limit": null
+    },
+    {
+      "id": "qwen/qwen4-35b-a3b:tee",
+      "provider": "Qwen",
+      "input": 0.029,
+      "output": 0.175,
+      "cached": 0.00145,
+      "ctx": "1.0M",
       "free": false,
       "limit": null
     },
@@ -411,16 +421,6 @@
       "input": 0.049999999999999996,
       "output": 0.16,
       "cached": 0.01,
-      "ctx": "1.0M",
-      "free": false,
-      "limit": null
-    },
-    {
-      "id": "qwen/qwen4-35b-a3b:tee",
-      "provider": "Qwen",
-      "input": 0.039,
-      "output": 0.29,
-      "cached": 0.002925,
       "ctx": "1.0M",
       "free": false,
       "limit": null
@@ -1426,6 +1426,16 @@
       "limit": null
     },
     {
+      "id": "qwen/qwen3-vl-235b-a22b-instruct",
+      "provider": "Qwen",
+      "input": 0.19999999999999998,
+      "output": 0.88,
+      "cached": 0.11,
+      "ctx": "262K",
+      "free": false,
+      "limit": null
+    },
+    {
       "id": "cognitivecomputations/dolphin-mistral-24b-venice-edition",
       "provider": "Cognitivecomputations",
       "input": 0.19999999999999998,
@@ -1790,16 +1800,6 @@
       "provider": "Qwen",
       "input": 0.3,
       "output": 1,
-      "cached": 0.09999999999999999,
-      "ctx": "262K",
-      "free": false,
-      "limit": null
-    },
-    {
-      "id": "qwen/qwen3-vl-235b-a22b-instruct",
-      "provider": "Qwen",
-      "input": 0.21,
-      "output": 1.9,
       "cached": 0.09999999999999999,
       "ctx": "262K",
       "free": false,
@@ -2206,16 +2206,6 @@
       "limit": null
     },
     {
-      "id": "z-ai/glm-5.2",
-      "provider": "Z Ai",
-      "input": 0.007,
-      "output": 5.800000000000001,
-      "cached": 0.006,
-      "ctx": "1.0M",
-      "free": false,
-      "limit": null
-    },
-    {
       "id": "inclusionai/ling-3.2-air",
       "provider": "Inclusionai",
       "input": 0.5,
@@ -2386,16 +2376,6 @@
       "limit": null
     },
     {
-      "id": "qwen/qwen3.5-397b-a17b",
-      "provider": "Qwen",
-      "input": 0.44999999999999996,
-      "output": 3,
-      "cached": 0.22,
-      "ctx": "262K",
-      "free": false,
-      "limit": null
-    },
-    {
       "id": "qwen/qwen-2.5-coder-32b-instruct",
       "provider": "Qwen",
       "input": 0.66,
@@ -2476,6 +2456,16 @@
       "limit": null
     },
     {
+      "id": "amazon/ergo-1.0:tee",
+      "provider": "Amazon",
+      "input": 0.6375000000000001,
+      "output": 1.9875,
+      "cached": 0.02135625,
+      "ctx": "1.0M",
+      "free": false,
+      "limit": null
+    },
+    {
       "id": "aion-labs/aion-3.0-mini",
       "provider": "Aion Labs",
       "input": 0.7,
@@ -2502,6 +2492,16 @@
       "output": 2.4,
       "cached": 0.6,
       "ctx": "128K",
+      "free": false,
+      "limit": null
+    },
+    {
+      "id": "z-ai/glm-5.2",
+      "provider": "Z Ai",
+      "input": 0.62,
+      "output": 2.42,
+      "cached": 0.14,
+      "ctx": "1.0M",
       "free": false,
       "limit": null
     },
@@ -2576,6 +2576,16 @@
       "limit": null
     },
     {
+      "id": "qwen/qwen3.5-397b-a17b",
+      "provider": "Qwen",
+      "input": 0.6,
+      "output": 3.5999999999999996,
+      "cached": 0.12,
+      "ctx": "262K",
+      "free": false,
+      "limit": null
+    },
+    {
       "id": "relace/relace-apply-3",
       "provider": "Relace",
       "input": 0.85,
@@ -2606,16 +2616,6 @@
       "limit": null
     },
     {
-      "id": "amazon/ergo-1.0:tee",
-      "provider": "Amazon",
-      "input": 0.765,
-      "output": 2.3850000000000002,
-      "cached": 0.025627499999999998,
-      "ctx": "1.0M",
-      "free": false,
-      "limit": null
-    },
-    {
       "id": "deepseek/deepseek-v4-pro",
       "provider": "DeepSeek",
       "input": 0.8899999999999999,
@@ -2628,9 +2628,9 @@
     {
       "id": "~moonshotai/kimi-pro-latest",
       "provider": "~Moonshotai",
-      "input": 0.2403,
-      "output": 8.1523,
-      "cached": 0.19999999999999998,
+      "input": 0.253,
+      "output": 8.1,
+      "cached": 0.18,
       "ctx": "1.0M",
       "free": false,
       "limit": null
