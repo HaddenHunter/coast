@@ -1,9 +1,9 @@
 {
   "_note": "本文件由 GitHub Actions 自动更新。页面只读取本地 pricing.json，不在用户访问时请求远端价格接口。数据源为 OpenRouter 公共 Models API，使用前仍建议核对官网。",
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "source": "OpenRouter Public Models API",
   "sourceUrl": "https://openrouter.ai/api/v1/models?sort=pricing-low-to-high",
-  "count": 473,
+  "count": 472,
   "models": [
     {
       "id": "~recursive/flint-latest:free",
@@ -176,22 +176,22 @@
       "limit": null
     },
     {
+      "id": "qwen/qwen4-35b-a3b",
+      "provider": "Qwen",
+      "input": 0.02,
+      "output": 0.15,
+      "cached": 0.02,
+      "ctx": "1.0M",
+      "free": false,
+      "limit": null
+    },
+    {
       "id": "openai/gpt-oss-20b:batch",
       "provider": "OpenAI",
       "input": 0.024,
       "output": 0.112,
       "cached": 0.024,
       "ctx": "131K",
-      "free": false,
-      "limit": null
-    },
-    {
-      "id": "qwen/qwen4-35b-a3b",
-      "provider": "Qwen",
-      "input": 0.024,
-      "output": 0.144,
-      "cached": 0.0012,
-      "ctx": "1.0M",
       "free": false,
       "limit": null
     },
@@ -396,6 +396,16 @@
       "limit": null
     },
     {
+      "id": "deepseek/deepseek-v4.1-flash-1214:batch",
+      "provider": "DeepSeek",
+      "input": 0.049999999999999996,
+      "output": 0.15,
+      "cached": 0,
+      "ctx": "1.0M",
+      "free": false,
+      "limit": null
+    },
+    {
       "id": "google/gemma-3-12b-it",
       "provider": "Google",
       "input": 0.049999999999999996,
@@ -411,16 +421,6 @@
       "input": 0.045,
       "output": 0.25,
       "cached": 0.0025,
-      "ctx": "1.0M",
-      "free": false,
-      "limit": null
-    },
-    {
-      "id": "deepseek/deepseek-v4.1-flash-1214:batch",
-      "provider": "DeepSeek",
-      "input": 0.049999999999999996,
-      "output": 0.19999999999999998,
-      "cached": 0.002,
       "ctx": "1.0M",
       "free": false,
       "limit": null
@@ -496,6 +496,26 @@
       "limit": null
     },
     {
+      "id": "~deepseek/deepseek-flash-latest",
+      "provider": "~Deepseek",
+      "input": 0.034,
+      "output": 0.45999999999999996,
+      "cached": 0.009,
+      "ctx": "1.0M",
+      "free": false,
+      "limit": null
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1214",
+      "provider": "DeepSeek",
+      "input": 0.034,
+      "output": 0.45999999999999996,
+      "cached": 0.009,
+      "ctx": "1.0M",
+      "free": false,
+      "limit": null
+    },
+    {
       "id": "mistralai/ministral-8b-2512:batch",
       "provider": "Mistral",
       "input": 0.075,
@@ -541,6 +561,16 @@
       "input": 0.06,
       "output": 0.24,
       "cached": 0.012,
+      "ctx": "262K",
+      "free": false,
+      "limit": null
+    },
+    {
+      "id": "qwen/qwen3.5-9b",
+      "provider": "Qwen",
+      "input": 0.078,
+      "output": 0.114,
+      "cached": 0.07,
       "ctx": "262K",
       "free": false,
       "limit": null
@@ -612,16 +642,6 @@
       "output": 0.22499999999999998,
       "cached": 0.015,
       "ctx": "1.0M",
-      "free": false,
-      "limit": null
-    },
-    {
-      "id": "qwen/qwen3.5-9b",
-      "provider": "Qwen",
-      "input": 0.08499999999999999,
-      "output": 0.125,
-      "cached": 0.0765,
-      "ctx": "262K",
       "free": false,
       "limit": null
     },
@@ -1126,6 +1146,16 @@
       "limit": null
     },
     {
+      "id": "reflection/beam-1.0-501b-a23b",
+      "provider": "Reflection",
+      "input": 0.125,
+      "output": 0.39999999999999997,
+      "cached": 0.015,
+      "ctx": "1.0M",
+      "free": false,
+      "limit": null
+    },
+    {
       "id": "xiaomi/mimo-v2.6-flash",
       "provider": "Xiaomi",
       "input": 0.14,
@@ -1246,42 +1276,12 @@
       "limit": null
     },
     {
-      "id": "qwen/qwen3-next-80b-a3b-instruct",
-      "provider": "Qwen",
-      "input": 0.09,
-      "output": 1.1,
-      "cached": 0.09,
-      "ctx": "262K",
-      "free": false,
-      "limit": null
-    },
-    {
-      "id": "qwen/qwen3.8-flash-next",
-      "provider": "Qwen",
-      "input": 0.15,
-      "output": 0.5,
-      "cached": 0.03,
-      "ctx": "262K",
-      "free": false,
-      "limit": null
-    },
-    {
       "id": "thinkingmachines/inkling-2-small",
       "provider": "Thinkingmachines",
       "input": 0.15,
       "output": 0.5,
       "cached": 0.03,
       "ctx": "1.0M",
-      "free": false,
-      "limit": null
-    },
-    {
-      "id": "qwen/qwen3.6-35b-a3b",
-      "provider": "Qwen",
-      "input": 0.117,
-      "output": 0.878,
-      "cached": 0.105,
-      "ctx": "262K",
       "free": false,
       "limit": null
     },
@@ -1306,32 +1306,12 @@
       "limit": null
     },
     {
-      "id": "~deepseek/deepseek-flash-latest",
-      "provider": "~Deepseek",
-      "input": 0.15,
-      "output": 0.6,
-      "cached": 0.003,
-      "ctx": "1.0M",
-      "free": false,
-      "limit": null
-    },
-    {
       "id": "cohere/command-r-08-2024",
       "provider": "Cohere",
       "input": 0.15,
       "output": 0.6,
       "cached": 0.15,
       "ctx": "128K",
-      "free": false,
-      "limit": null
-    },
-    {
-      "id": "deepseek/deepseek-v4.1-flash-1214",
-      "provider": "DeepSeek",
-      "input": 0.15,
-      "output": 0.6,
-      "cached": 0.003,
-      "ctx": "1.0M",
       "free": false,
       "limit": null
     },
@@ -1386,11 +1366,31 @@
       "limit": null
     },
     {
+      "id": "qwen/qwen3-next-80b-a3b-instruct",
+      "provider": "Qwen",
+      "input": 0.09999999999999999,
+      "output": 1.1,
+      "cached": 0.07,
+      "ctx": "262K",
+      "free": false,
+      "limit": null
+    },
+    {
       "id": "qwen/qwen3-vl-30b-a3b-instruct",
       "provider": "Qwen",
       "input": 0.15,
       "output": 0.6,
       "cached": 0.15,
+      "ctx": "262K",
+      "free": false,
+      "limit": null
+    },
+    {
+      "id": "qwen/qwen3.6-35b-a3b",
+      "provider": "Qwen",
+      "input": 0.12,
+      "output": 0.8999999999999999,
+      "cached": 0.108,
       "ctx": "262K",
       "free": false,
       "limit": null
@@ -1482,16 +1482,6 @@
       "output": 0.6468,
       "cached": 0.00686,
       "ctx": "1.0M",
-      "free": false,
-      "limit": null
-    },
-    {
-      "id": "qwen/qwen3-vl-235b-a22b-instruct",
-      "provider": "Qwen",
-      "input": 0.19999999999999998,
-      "output": 0.88,
-      "cached": 0.11,
-      "ctx": "262K",
       "free": false,
       "limit": null
     },
@@ -1856,12 +1846,12 @@
       "limit": null
     },
     {
-      "id": "reflection/beam-1.0-501b-a23b",
-      "provider": "Reflection",
-      "input": 0.3,
-      "output": 1,
-      "cached": 0.04,
-      "ctx": "1.0M",
+      "id": "qwen/qwen3-vl-235b-a22b-instruct",
+      "provider": "Qwen",
+      "input": 0.21,
+      "output": 1.9,
+      "cached": 0.09999999999999999,
+      "ctx": "262K",
       "free": false,
       "limit": null
     },
@@ -1938,6 +1928,16 @@
     {
       "id": "motif-technologies/motif-3",
       "provider": "Motif Technologies",
+      "input": 0.3,
+      "output": 1.2,
+      "cached": 0.06,
+      "ctx": "262K",
+      "free": false,
+      "limit": null
+    },
+    {
+      "id": "nvidia/nemotron-3-ultra-550b-a55b",
+      "provider": "Nvidia",
       "input": 0.3,
       "output": 1.2,
       "cached": 0.06,
@@ -2326,16 +2326,6 @@
       "limit": null
     },
     {
-      "id": "nvidia/nemotron-3-ultra-550b-a55b",
-      "provider": "Nvidia",
-      "input": 0.5,
-      "output": 2.2,
-      "cached": 0.09999999999999999,
-      "ctx": "262K",
-      "free": false,
-      "limit": null
-    },
-    {
       "id": "anthropic/claude-haiku-4.5:batch",
       "provider": "Anthropic",
       "input": 0.5,
@@ -2382,6 +2372,16 @@
       "output": 2.5,
       "cached": 0.024999999999999998,
       "ctx": "1.1M",
+      "free": false,
+      "limit": null
+    },
+    {
+      "id": "qwen/qwen3.5-397b-a17b",
+      "provider": "Qwen",
+      "input": 0.44999999999999996,
+      "output": 3,
+      "cached": 0.22,
+      "ctx": "262K",
       "free": false,
       "limit": null
     },
@@ -2506,26 +2506,6 @@
       "limit": null
     },
     {
-      "id": "~deepseek/deepseek-pro-latest",
-      "provider": "~Deepseek",
-      "input": 0.66,
-      "output": 1.9800000000000002,
-      "cached": 0.022,
-      "ctx": "1.0M",
-      "free": false,
-      "limit": null
-    },
-    {
-      "id": "deepseek/deepseek-v4-pro-0813",
-      "provider": "DeepSeek",
-      "input": 0.66,
-      "output": 1.9800000000000002,
-      "cached": 0.022,
-      "ctx": "1.0M",
-      "free": false,
-      "limit": null
-    },
-    {
       "id": "z-ai/glm-5.2",
       "provider": "Z Ai",
       "input": 0.62,
@@ -2606,16 +2586,6 @@
       "limit": null
     },
     {
-      "id": "qwen/qwen3.5-397b-a17b",
-      "provider": "Qwen",
-      "input": 0.6,
-      "output": 3.5999999999999996,
-      "cached": 0.12,
-      "ctx": "262K",
-      "free": false,
-      "limit": null
-    },
-    {
       "id": "relace/relace-apply-3",
       "provider": "Relace",
       "input": 0.85,
@@ -2648,9 +2618,9 @@
     {
       "id": "~moonshotai/kimi-pro-latest",
       "provider": "~Moonshotai",
-      "input": 0.21,
+      "input": 0.207,
       "output": 8.1,
-      "cached": 0.18,
+      "cached": 0.17800000000000002,
       "ctx": "1.0M",
       "free": false,
       "limit": null
@@ -2658,9 +2628,9 @@
     {
       "id": "moonshotai/kimi-k3.1-pro",
       "provider": "Moonshotai",
-      "input": 0.21,
+      "input": 0.207,
       "output": 8.1,
-      "cached": 0.18,
+      "cached": 0.17800000000000002,
       "ctx": "1.0M",
       "free": false,
       "limit": null
@@ -3191,6 +3161,26 @@
       "input": 1.2,
       "output": 5,
       "cached": 0.27,
+      "ctx": "1.0M",
+      "free": false,
+      "limit": null
+    },
+    {
+      "id": "~deepseek/deepseek-pro-latest",
+      "provider": "~Deepseek",
+      "input": 1.32,
+      "output": 3.9600000000000004,
+      "cached": 0.044,
+      "ctx": "1.0M",
+      "free": false,
+      "limit": null
+    },
+    {
+      "id": "deepseek/deepseek-v4-pro-0813",
+      "provider": "DeepSeek",
+      "input": 1.32,
+      "output": 3.9600000000000004,
+      "cached": 0.044,
       "ctx": "1.0M",
       "free": false,
       "limit": null
@@ -4076,6 +4066,16 @@
       "limit": null
     },
     {
+      "id": "juice/juice-1",
+      "provider": "Juice",
+      "input": 3.1999999999999997,
+      "output": 17.6,
+      "cached": 3.1999999999999997,
+      "ctx": "32K",
+      "free": false,
+      "limit": null
+    },
+    {
       "id": "qwen/qwen3.8-max-prime",
       "provider": "Qwen",
       "input": 4,
@@ -4202,16 +4202,6 @@
       "output": 20,
       "cached": 0.19999999999999998,
       "ctx": "1.1M",
-      "free": false,
-      "limit": null
-    },
-    {
-      "id": "juice/juice-1",
-      "provider": "Juice",
-      "input": 4,
-      "output": 22,
-      "cached": 4,
-      "ctx": "32K",
       "free": false,
       "limit": null
     },
