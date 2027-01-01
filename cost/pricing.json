@@ -1,9 +1,9 @@
 {
   "_note": "本文件由 GitHub Actions 自动更新。页面只读取本地 pricing.json，不在用户访问时请求远端价格接口。数据源为 OpenRouter 公共 Models API，使用前仍建议核对官网。",
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "source": "OpenRouter Public Models API",
   "sourceUrl": "https://openrouter.ai/api/v1/models?sort=pricing-low-to-high",
-  "count": 491,
+  "count": 489,
   "models": [
     {
       "id": "~recursive/flint-latest:free",
@@ -516,16 +516,6 @@
       "limit": null
     },
     {
-      "id": "deepseek/deepseek-v4.1-flash",
-      "provider": "DeepSeek",
-      "input": 0.049999999999999996,
-      "output": 0.24,
-      "cached": 0.024,
-      "ctx": "1.0M",
-      "free": false,
-      "limit": null
-    },
-    {
       "id": "anthropic/claude-haiku-5.5:batch",
       "provider": "Anthropic",
       "input": 0.049999999999999996,
@@ -626,16 +616,6 @@
       "limit": null
     },
     {
-      "id": "microsoft/phi-4",
-      "provider": "Microsoft",
-      "input": 0.07,
-      "output": 0.14,
-      "cached": 0.07,
-      "ctx": "16K",
-      "free": false,
-      "limit": null
-    },
-    {
       "id": "thinkingmachines/inkling-2-mini:tee",
       "provider": "Thinkingmachines",
       "input": 0.06,
@@ -652,6 +632,16 @@
       "output": 0.39999999999999997,
       "cached": 0.01,
       "ctx": "400K",
+      "free": false,
+      "limit": null
+    },
+    {
+      "id": "openai/gpt-oss-safeguard-20b",
+      "provider": "OpenAI",
+      "input": 0.07,
+      "output": 0.19999999999999998,
+      "cached": 0.07,
+      "ctx": "131K",
       "free": false,
       "limit": null
     },
@@ -1206,16 +1196,6 @@
       "limit": null
     },
     {
-      "id": "reflection/beam-1.0-501b-a23b",
-      "provider": "Reflection",
-      "input": 0.125,
-      "output": 0.39999999999999997,
-      "cached": 0.015,
-      "ctx": "1.0M",
-      "free": false,
-      "limit": null
-    },
-    {
       "id": "xiaomi/mimo-v2.6-flash",
       "provider": "Xiaomi",
       "input": 0.14,
@@ -1246,22 +1226,22 @@
       "limit": null
     },
     {
+      "id": "deepseek/deepseek-v4.1-flash",
+      "provider": "DeepSeek",
+      "input": 0.13,
+      "output": 0.59,
+      "cached": 0.002,
+      "ctx": "1.0M",
+      "free": false,
+      "limit": null
+    },
+    {
       "id": "qwen/qwen3-coder-next:tee",
       "provider": "Qwen",
       "input": 0.11,
       "output": 0.7999999999999999,
       "cached": 0.0495,
       "ctx": "262K",
-      "free": false,
-      "limit": null
-    },
-    {
-      "id": "mistralai/codestral-2508:batch",
-      "provider": "Mistral",
-      "input": 0.15,
-      "output": 0.44999999999999996,
-      "cached": 0.015,
-      "ctx": "256K",
       "free": false,
       "limit": null
     },
@@ -1346,12 +1326,12 @@
       "limit": null
     },
     {
-      "id": "openai/gpt-oss-safeguard-20b",
-      "provider": "OpenAI",
-      "input": 0.16999999999999998,
-      "output": 0.36,
-      "cached": 0.09,
-      "ctx": "131K",
+      "id": "~deepseek/deepseek-flash-latest",
+      "provider": "~Deepseek",
+      "input": 0.15,
+      "output": 0.6,
+      "cached": 0.003,
+      "ctx": "1.0M",
       "free": false,
       "limit": null
     },
@@ -1362,6 +1342,16 @@
       "output": 0.6,
       "cached": 0.15,
       "ctx": "128K",
+      "free": false,
+      "limit": null
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1214",
+      "provider": "DeepSeek",
+      "input": 0.15,
+      "output": 0.6,
+      "cached": 0.003,
+      "ctx": "1.0M",
       "free": false,
       "limit": null
     },
@@ -1776,6 +1766,26 @@
       "limit": null
     },
     {
+      "id": "qwen/qwen3.5-27b",
+      "provider": "Qwen",
+      "input": 0.195,
+      "output": 1.56,
+      "cached": 0.195,
+      "ctx": "262K",
+      "free": false,
+      "limit": null
+    },
+    {
+      "id": "reflection/beam-1.0-501b-a23b",
+      "provider": "Reflection",
+      "input": 0.26,
+      "output": 1,
+      "cached": 0.04,
+      "ctx": "1.0M",
+      "free": false,
+      "limit": null
+    },
+    {
       "id": "deepseek/deepseek-chat",
       "provider": "DeepSeek",
       "input": 0.2574,
@@ -1802,16 +1812,6 @@
       "output": 0.8999999999999999,
       "cached": 0.06,
       "ctx": "262K",
-      "free": false,
-      "limit": null
-    },
-    {
-      "id": "mistralai/codestral-2508",
-      "provider": "Mistral",
-      "input": 0.3,
-      "output": 0.8999999999999999,
-      "cached": 0.03,
-      "ctx": "256K",
       "free": false,
       "limit": null
     },
@@ -1946,27 +1946,7 @@
       "limit": null
     },
     {
-      "id": "~deepseek/deepseek-flash-latest",
-      "provider": "~Deepseek",
-      "input": 0.3,
-      "output": 1.2,
-      "cached": 0.006,
-      "ctx": "1.0M",
-      "free": false,
-      "limit": null
-    },
-    {
       "id": "deepseek/deepseek-v4.1-flash-1017:tee",
-      "provider": "DeepSeek",
-      "input": 0.3,
-      "output": 1.2,
-      "cached": 0.006,
-      "ctx": "1.0M",
-      "free": false,
-      "limit": null
-    },
-    {
-      "id": "deepseek/deepseek-v4.1-flash-1214",
       "provider": "DeepSeek",
       "input": 0.3,
       "output": 1.2,
@@ -2196,16 +2176,6 @@
       "limit": null
     },
     {
-      "id": "qwen/qwen3.5-27b",
-      "provider": "Qwen",
-      "input": 0.26,
-      "output": 2.6,
-      "cached": 0.26,
-      "ctx": "262K",
-      "free": false,
-      "limit": null
-    },
-    {
       "id": "qwen/qwen3.6-plus",
       "provider": "Qwen",
       "input": 0.325,
@@ -2221,6 +2191,16 @@
       "input": 0.435,
       "output": 0.87,
       "cached": 0.0036,
+      "ctx": "1.0M",
+      "free": false,
+      "limit": null
+    },
+    {
+      "id": "amazon/ergo-1.0:batch",
+      "provider": "Amazon",
+      "input": 0.40900000000000003,
+      "output": 1.226,
+      "cached": 0.015,
       "ctx": "1.0M",
       "free": false,
       "limit": null
@@ -2271,36 +2251,6 @@
       "input": 0.39999999999999997,
       "output": 1.5999999999999999,
       "cached": 0.09999999999999999,
-      "ctx": "1.0M",
-      "free": false,
-      "limit": null
-    },
-    {
-      "id": "google/gemini-3.6-flash:batch",
-      "provider": "Google",
-      "input": 0.375,
-      "output": 1.875,
-      "cached": 0.0375,
-      "ctx": "1.0M",
-      "free": false,
-      "limit": null
-    },
-    {
-      "id": "google/gemini-3.7-flash:batch",
-      "provider": "Google",
-      "input": 0.375,
-      "output": 1.875,
-      "cached": 0.0375,
-      "ctx": "1.0M",
-      "free": false,
-      "limit": null
-    },
-    {
-      "id": "google/gemini-3.8-flash:batch",
-      "provider": "Google",
-      "input": 0.375,
-      "output": 1.875,
-      "cached": 0.0375,
       "ctx": "1.0M",
       "free": false,
       "limit": null
@@ -2366,16 +2316,6 @@
       "limit": null
     },
     {
-      "id": "amazon/ergo-1.0:batch",
-      "provider": "Amazon",
-      "input": 0.468,
-      "output": 1.403,
-      "cached": 0.015,
-      "ctx": "1.0M",
-      "free": false,
-      "limit": null
-    },
-    {
       "id": "qwen/qwen3.6-27b:tee",
       "provider": "Qwen",
       "input": 0.31,
@@ -2392,6 +2332,16 @@
       "output": 0.7999999999999999,
       "cached": 0.25,
       "ctx": "33K",
+      "free": false,
+      "limit": null
+    },
+    {
+      "id": "qwen/qwen3.6-27b",
+      "provider": "Qwen",
+      "input": 0.32,
+      "output": 3.1999999999999997,
+      "cached": 0.32,
+      "ctx": "262K",
       "free": false,
       "limit": null
     },
@@ -2492,16 +2442,6 @@
       "output": 1,
       "cached": 0.66,
       "ctx": "33K",
-      "free": false,
-      "limit": null
-    },
-    {
-      "id": "qwen/qwen3.6-27b",
-      "provider": "Qwen",
-      "input": 0.44999999999999996,
-      "output": 3.1999999999999997,
-      "cached": 0.09999999999999999,
-      "ctx": "262K",
       "free": false,
       "limit": null
     },
@@ -2786,7 +2726,7 @@
       "limit": null
     },
     {
-      "id": "google/gemini-3.6-flash",
+      "id": "google/gemini-3.6-flash:batch",
       "provider": "Google",
       "input": 0.75,
       "output": 3.75,
@@ -2796,7 +2736,17 @@
       "limit": null
     },
     {
-      "id": "google/gemini-3.7-flash",
+      "id": "google/gemini-3.7-flash:batch",
+      "provider": "Google",
+      "input": 0.75,
+      "output": 3.75,
+      "cached": 0.075,
+      "ctx": "1.0M",
+      "free": false,
+      "limit": null
+    },
+    {
+      "id": "google/gemini-3.8-flash:batch",
       "provider": "Google",
       "input": 0.75,
       "output": 3.75,
@@ -2912,16 +2862,6 @@
       "output": 2,
       "cached": 0.16,
       "ctx": "1M",
-      "free": false,
-      "limit": null
-    },
-    {
-      "id": "google/gemini-3.8-flash",
-      "provider": "Google",
-      "input": 0.8250000000000001,
-      "output": 4.125,
-      "cached": 0.0825,
-      "ctx": "1.0M",
       "free": false,
       "limit": null
     },
@@ -3326,12 +3266,32 @@
       "limit": null
     },
     {
+      "id": "~z-ai/glm-latest:tee",
+      "provider": "~Z Ai",
+      "input": 1.4,
+      "output": 4.4,
+      "cached": 0.25998,
+      "ctx": "262K",
+      "free": false,
+      "limit": null
+    },
+    {
       "id": "z-ai/glm-5.4",
       "provider": "Z Ai",
       "input": 1.4,
       "output": 4.4,
       "cached": 0.26,
       "ctx": "1.0M",
+      "free": false,
+      "limit": null
+    },
+    {
+      "id": "z-ai/glm-5.4:tee",
+      "provider": "Z Ai",
+      "input": 1.4,
+      "output": 4.4,
+      "cached": 0.25998,
+      "ctx": "262K",
       "free": false,
       "limit": null
     },
@@ -3446,6 +3406,26 @@
       "limit": null
     },
     {
+      "id": "google/gemini-3.6-flash",
+      "provider": "Google",
+      "input": 1.5,
+      "output": 7.5,
+      "cached": 0.15,
+      "ctx": "1.0M",
+      "free": false,
+      "limit": null
+    },
+    {
+      "id": "google/gemini-3.7-flash",
+      "provider": "Google",
+      "input": 1.5,
+      "output": 7.5,
+      "cached": 0.15,
+      "ctx": "1.0M",
+      "free": false,
+      "limit": null
+    },
+    {
       "id": "google/gemini-4-hydrogen",
       "provider": "Google",
       "input": 1.5,
@@ -3546,16 +3526,6 @@
       "limit": null
     },
     {
-      "id": "~z-ai/glm-latest:tee",
-      "provider": "~Z Ai",
-      "input": 1.7999999999999998,
-      "output": 5.75,
-      "cached": 0.44999999999999996,
-      "ctx": "1.0M",
-      "free": false,
-      "limit": null
-    },
-    {
       "id": "z-ai/glm-5.3:tee",
       "provider": "Z Ai",
       "input": 1.7999999999999998,
@@ -3592,6 +3562,16 @@
       "output": 9,
       "cached": 1.5,
       "ctx": "131K",
+      "free": false,
+      "limit": null
+    },
+    {
+      "id": "google/gemini-3.8-flash",
+      "provider": "Google",
+      "input": 1.6500000000000001,
+      "output": 8.25,
+      "cached": 0.165,
+      "ctx": "1.0M",
       "free": false,
       "limit": null
     },
